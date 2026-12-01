@@ -4,9 +4,9 @@ An ERC-20 token on Base whose weekly emission follows US mortality data from the
 This repository holds the contracts, the oracle that reports the data, and the public page
 that lets anyone check every report.
 
-> **Status:** in development, testnet only. Not audited. BCUS is not for sale and this is not
-> an investment offer. The code here is newer than the current Base Sepolia deployment and will
-> be redeployed before any further step.
+> **Status:** live on Base mainnet since 30 November 2026 (commit `0d5a10c`). Mining and staking
+> are public and open. BCUS is created only through mining and staking; it is not sold, and this
+> is not an investment offer. The contracts are not externally audited.
 
 Detailed documentation is in German: [README.de.md](README.de.md) (contracts, deployment) and
 [FAKTOR.md](FAKTOR.md) (why the emission rule looks the way it does, with a simulation over 2015–2024).
