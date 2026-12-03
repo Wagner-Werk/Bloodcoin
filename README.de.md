@@ -1,6 +1,6 @@
 # BCUS-Token auf Base (mit Sterbe-Logik)
 
-Stand: 11.10.2026. Entwurf, **nicht auditiert, nicht deployt**. Vor echtem Geld: externes Audit.
+Stand: 01.12.2026. **Live auf Base-Mainnet seit 30.11.2026** (Commit `0d5a10c`), Mining und Staking öffentlich. BCUS entsteht nur durch Mining und Staking und wird nicht verkauft. **Nicht extern auditiert.**
 
 ## Was hier liegt
 
